@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Miki Market",
+  "description": "A premium, responsive digital marketplace designed for Telegram and web viewports, featuring smart filters, custom product additions, a fluid interactive cart, and seller checkout flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
